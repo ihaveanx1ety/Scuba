@@ -1,3 +1,5 @@
+# Project author: Sid Reddy
+
 import cv2
 import mediapipe as mp
 
